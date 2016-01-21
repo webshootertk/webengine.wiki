@@ -1,4 +1,4 @@
-    python bold_cleanup.py -h
+    > python bold_cleanup.py -h
     usage: bold_cleanup.py [-h] path
 
     removes all bad bold and italic markup
