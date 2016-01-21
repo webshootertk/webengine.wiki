@@ -2,7 +2,7 @@
 
 a script that will gather, correct, and convert html (raw) files to markdown, as well as download all the original images.
     
-    python webengine.py -h
+    > python webengine.py -h
     usage: webengine.py [-h] url href src type case
 
     get all content (html / images) from a wiki (site) and convert to markdown
