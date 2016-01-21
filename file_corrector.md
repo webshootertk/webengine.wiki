@@ -1,6 +1,6 @@
 a script that will change all the `href` and `src` in image and link tags.
 
-    $> python file_corrector.py -h
+    > python file_corrector.py -h
     usage: file_corrector.py [-h] path save url img
 
     converts all the href and scr to point to full path / different location
