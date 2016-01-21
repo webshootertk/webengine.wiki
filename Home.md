@@ -29,17 +29,17 @@ Once this is completed you will have 5 directories.
 this script is the driver for all the others:
 
 * wiki `type=wiki`
-  * [url_gatherer](https://github.com/aims-group/webshooter/wiki/url_gatherer) 
-  * [file_gatherer](https://github.com/aims-group/webshooter/wiki/file_gatherer) 
+  * [url_gatherer](https://github.com/webshootertk/webengine/wiki/url_gatherer) 
+  * [file_gatherer](https://github.com/webshootertk/webengine/wiki/file_gatherer) 
 * site `type=site`
-  * [site_gatherer](https://github.com/aims-group/webshooter/wiki/site_gatherer)
-* [file_corrector](https://github.com/aims-group/webshooter/wiki/file_corrector)
-* [file_converter](https://github.com/aims-group/webshooter/wiki/file_converter) 
-* [image_gaterer](https://github.com/aims-group/webshooter/wiki/image_gatherer)
-* [bold_cleanup](https://github.com/aims-group/webshooter/wiki/bold_cleanup)
-* [head_adder](https://github.com/aims-group/webshooter/wiki/head_adder)
+  * [site_gatherer](https://github.com/webshootertk/webengine/wiki/site_gatherer)
+* [file_corrector](https://github.com/webshootertk/webengine/wiki/file_corrector)
+* [file_converter](https://github.com/webshootertk/webengine/wiki/file_converter) 
+* [image_gaterer](https://github.com/webshootertk/webengine/wiki/image_gatherer)
+* [bold_cleanup](https://github.com/webshootertk/webengine/wiki/bold_cleanup)
+* [head_adder](https://github.com/webshootertk/webengine/wiki/head_adder)
 
-you will want to view a few of the files in md_files to determine how many lines of the top and bottom are not needed. (old headers, menus, or footers) and then call [filetrimmer](https://github.com/aims-group/webshooter/wiki/filetrimmer)
+you will want to view a few of the files in md_files to determine how many lines of the top and bottom are not needed. (old headers, menus, or footers) and then call [filetrimmer](https://github.com/webshootertk/webengine/wiki/filetrimmer)
 
     python filetrimmer.py converted_files X Y
 
