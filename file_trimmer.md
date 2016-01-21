@@ -1,6 +1,6 @@
 a script to remove headers and footers, will remove x number of lines from the top and y number of lines from the bottom of all the files in a directory.
 
-    python file_trimmer.py -h
+    > python file_trimmer.py -h
     usage: file_trimmer.py [-h] path topfile bottomfile
     
     removes X lines from top and Y lines from bottom of a file
